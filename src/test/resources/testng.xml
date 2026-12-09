@@ -1,0 +1,18 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="automationintesting.online">
+    <test name="Page Object (design)">
+        <classes>
+            <class name="com.stv.design.designtests.MainTest"/>
+        </classes>
+    </test>
+    <test name="Page Factory (factory)">
+        <classes>
+            <class name="com.stv.factory.factorytests.MainFactoryTest"/>
+        </classes>
+    </test>
+    <test name="BDD (cucumber)">
+        <classes>
+            <class name="com.stv.bdd_framework.CucumberRunnerTest"/>
+        </classes>
+    </test>
+</suite>
