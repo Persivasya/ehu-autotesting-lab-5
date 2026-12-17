@@ -26,6 +26,10 @@ public class AdminRoomsPage extends FactoryPage {
     return waits.urlContains(PATH) && waits.isVisible(createRoomButton);
   }
 
+  public boolean isClosed() {
+    return waits.until(d -> !d.getCurrentUrl().contains(PATH));
+  }
+
   public boolean isLogoutAvailable() {
     return waits.isVisible(logoutButton);
   }

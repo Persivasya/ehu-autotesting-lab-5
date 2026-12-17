@@ -26,11 +26,6 @@ public class ContactFormStep {
     Assert.assertTrue(mainPage().areContactFieldsEmpty(), "Contact form fields are not empty");
   }
 
-  @When("the user enters {string} as the contact name")
-  public void userEntersContactName(String name) {
-    mainPage().enterContactName(name);
-  }
-
   @When("the user submits the contact form")
   public void userSubmitsContactForm() {
     mainPage().submitContact();
@@ -40,12 +35,5 @@ public class ContactFormStep {
   public void contactFormErrorsAreShown(int expectedCount) {
     List<String> errors = mainPage().waitForContactErrors();
     Assert.assertEquals(errors.size(), expectedCount, "Unexpected validation errors: " + errors);
-  }
-
-  @Then("the contact form error {string} is not shown")
-  public void contactFormErrorIsNotShown(String error) {
-    List<String> errors = mainPage().getContactErrors();
-    Assert.assertTrue(errors.stream().noneMatch(e -> e.equalsIgnoreCase(error)),
-        "Error '" + error + "' should not be shown: " + errors);
   }
 }
