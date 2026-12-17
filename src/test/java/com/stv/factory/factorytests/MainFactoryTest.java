@@ -38,7 +38,7 @@ public class MainFactoryTest extends BasicFactoryTest {
         .waitForContactErrors();
 
     Assert.assertEquals(errors.size(), 7, "Unexpected validation errors: " + errors);
-    Assert.assertTrue(errors.stream().noneMatch(e -> e.equalsIgnoreCase("Subject may not be blank")),
-        "Error 'Subject may not be blank' should not be shown: " + errors);
+    Assert.assertTrue(errors.stream().noneMatch(e -> e.equalsIgnoreCase("Name may not be blank")),
+        "Error 'Name may not be blank' should not be shown: " + errors);
   }
 }
