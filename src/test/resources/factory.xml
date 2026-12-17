@@ -3,6 +3,7 @@
     <test name="Page Factory (factory)">
         <classes>
             <class name="com.stv.factory.factorytests.MainFactoryTest"/>
+            <class name="com.stv.factory.factorytests.AdminSessionFactoryTest"/>
         </classes>
     </test>
 </suite>
