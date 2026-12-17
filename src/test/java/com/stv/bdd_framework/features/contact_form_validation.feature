@@ -16,4 +16,4 @@ Feature: Contact form validation
     When the user enters "John Tester" as the contact name
     And the user submits the contact form
     Then 7 contact form errors are shown
-    And the contact form error "Subject may not be blank" is not shown
+    And the contact form error "Name may not be blank" is not shown
