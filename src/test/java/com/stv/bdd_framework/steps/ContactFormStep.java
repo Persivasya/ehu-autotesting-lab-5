@@ -38,9 +38,8 @@ public class ContactFormStep {
 
   @Then("{int} contact form errors are shown")
   public void contactFormErrorsAreShown(int expectedCount) {
-    List<String> errors = mainPage().getContactErrors();
-    Assert.assertTrue(errors.stream().noneMatch(e -> e.equalsIgnoreCase(error)),
-        "Error '" + error + "' should not be shown: " + errors);
+    List<String> errors = mainPage().waitForContactErrors();
+    Assert.assertEquals(errors.size(), expectedCount, "Unexpected validation errors: " + errors);
   }
 
   @Then("the contact form error {string} is not shown")
